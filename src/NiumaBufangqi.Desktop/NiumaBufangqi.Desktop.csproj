@@ -15,7 +15,7 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../NiumaBufangqi.Core/NiumaBufangqi.Core.csproj" />
-    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4314.35" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
     <Resource Include="../../assets/app-icon.ico" Link="Assets/app-icon.ico" />
     <Content Include="../../index.html;../../styles.css;../../panel-layout.css;../../paper-play.css;../../desktop.css;../../model.js;../../desktop-bridge.js;../../app.js;../../paper-play.js"
              Link="WebAssets/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
